@@ -17,3 +17,5 @@ Tenho mais de 10 anos de experiência profissional em outras áreas, com trabalh
 ## Contato
 
 - LinkedIn: https://www.linkedin.com/in/luis-felipe-a59a43448/
+- E-mail: luisfelipeferreirasilva97@gmail.com
+- WhatsApp: (88) 92159-8563
