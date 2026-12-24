@@ -2,11 +2,11 @@
 
 Estudante de **Análise e Desenvolvimento de Sistemas** (EAD, Estácio — polo Juazeiro do Norte-CE), no 2º semestre, com conclusão prevista para 2028. Estou em transição para a área de tecnologia e busco uma oportunidade de **estágio em TI**, 100% remoto ou presencial em Juazeiro do Norte-CE, com disponibilidade de 6 a 8 horas por dia.
 
-## Tecnologias em estudo
+## Tecnologias que estou começando a estudar
 
-- HTML e CSS
-- JavaScript
-- Python
+- HTML e CSS (começando)
+- JavaScript (começando)
+- Python (começando)
 - Linguagem C
 - Banco de dados
 
