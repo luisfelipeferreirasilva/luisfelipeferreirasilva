@@ -1,16 +1,19 @@
-## Hi there 👋
+# Olá, eu sou Luis Felipe 👋
 
-<!--
-**luisfelipeferreirasilva/luisfelipeferreirasilva** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de **Análise e Desenvolvimento de Sistemas** (EAD, Estácio — polo Juazeiro do Norte-CE), no 2º semestre, com conclusão prevista para 2028. Estou em transição para a área de tecnologia e busco uma oportunidade de **estágio em TI**, 100% remoto ou presencial em Juazeiro do Norte-CE, com disponibilidade de 6 a 8 horas por dia.
 
-Here are some ideas to get you started:
+## Tecnologias em estudo
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- HTML e CSS
+- JavaScript
+- Python
+- Linguagem C
+- Banco de dados
+
+## Sobre mim
+
+Tenho mais de 10 anos de experiência profissional em outras áreas, com trabalho que exige precisão em medidas, montagem, cumprimento de prazos e trabalho em equipe. Agora estou aplicando essa disciplina aos estudos de programação e construindo projetos para evoluir como desenvolvedor.
+
+## Contato
+
+- LinkedIn: https://www.linkedin.com/in/luis-felipe-a59a43448/
